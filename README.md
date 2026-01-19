@@ -134,7 +134,8 @@ This controller works with DTMF-based robots including:
 
 ## Credits
 
-**Inspired by**: [Kenny Storm (Scruffynorseman)](https://www.youtube.com/watch?v=q2_7oxHHZ1U&list=PLxmt8zABB71q9mBGFcQ04k3DVVC7AFYMQ) - His YouTube playlist on DTMF robot controllers provided the inspiration for this project.
+**Inspired by**: [Kenny Storm (Scruffynorseman)](https://www.youtube.com/watch?v=q2_7oxHHZ1U&list=PLxmt8zABB71q9mBGFcQ04k3DVVC7AFYMQ) - His YouTube  on 
+How To Control An Omnibot 5402 With A Phone and A Bluetooth Cassette Adapter provided the inspiration for this project.
 
 **Philosophy**: This project takes Kenny's great ideas and makes them open source with enhanced calibration features, so you don't need an soundboard app - just your browser!
 
