@@ -1,4 +1,4 @@
-# 🤖 Robot Controller
+# 🤖 Robot Controller (Tomy Bots from the 80's) by Mario The Maker 
 
 A web-based controller for DTMF-based robots (like the Tomy Omnibot). Control your robot with your keyboard, mouse, or create custom movement sequences. No soundboard app needed!
 
@@ -189,6 +189,6 @@ No installation, no dependencies, no soundboard app required - just open, calibr
 
 **Created for**: Vintage robot enthusiasts and makers who love retro tech
 
-**Inspired by**: Kenny Storm (Scruffynorseman) and the DTMF robot controller community
+**Inspired by**: Kenny Storm (Scruffynorseman) video
 
 **License**: Open Source - Feel free to modify and share!
